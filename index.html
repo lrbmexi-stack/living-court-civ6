@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Living Court — A Civilization VI Strategist's Compendium</title>
+<meta name="description" content="An interactive compendium of 77 Civilization VI leaders: abilities, agendas, synergies, and strategy tuned to your installed mods.">
+<link rel="preconnect" href="/">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%9B%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header id="topbar">
+  <a class="brand" href="#/" aria-label="The Living Court, home">
+    <span class="brand-mark">✶</span>
+    <span class="brand-name">The Living Court</span>
+  </a>
+  <nav class="topnav">
+    <a href="#/court" data-nav="court">The Court</a>
+    <a href="#/advisor" data-nav="advisor">The Vizier</a>
+    <a href="#/credits" data-nav="credits">Sources</a>
+  </nav>
+  <div class="topright">
+    <span id="passportMeter" class="passport-meter" title="Audiences held">
+      <span class="seal">◈</span><b id="passportCount">0</b><span class="passport-of">/ 77</span>
+    </span>
+    <button id="themeBtn" class="icon-btn" aria-label="Toggle light or dark"><svg id="themeIcon" viewBox="0 0 24 24"></svg></button>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<footer id="foot">
+  <span>Data read from the Civilization VI files and the CIVITAS City-States mod. Strategy and history written for this compendium. Portraits are public domain or openly licensed, credited under <a href="#/credits">Sources</a>.</span>
+  <span class="mark">LBB</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
